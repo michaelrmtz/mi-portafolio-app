@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>💰 Mi Portafolio</h1>
+    <p id="capital-total">Capital total: $0</p>
+    <p id="contador-instituciones">
+        Total instituciones: 0
+    </p>
+
+    <div class="wrap">
+        <form id="formulario">
+            <label for="entrada-institucion">
+                Institución:
+            </label>
+            <input id="entrada-institucion" type="text" placeholder="Ej. Nu, Klar, Finsus" />
+            <button type="submit">
+                Agregar
+            </button>
+        </form>
+    </div>
+    <div id="lista-instituciones"></div>
+    <div id="modal">
+        <div id="contenido-modal">
+        </div>
+    </div>
+    <script type="module" src="./principal/principal.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8FAFC;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#contador-instituciones {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2563EB;
+    font-weight: bold;
+}
+
+.wrap {
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+#formulario {
+    margin-bottom: 30px;
+}
+
+#entrada-institucion {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #D1D5DB;
+    border-radius: 10px;
+}
+
+#entrada-institucion:focus {
+    outline: none;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, .15);
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #2563EB;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1D4ED8;
+}
+
+#lista-instituciones {
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-institucion {
+    padding: 20px;
+    border-radius: 18px;
+    background-color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,.06);
+    transition: all .25s ease;
+}
+
+.tarjeta-institucion:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.12);
+}
+
+.tarjeta-institucion h3 {
+    margin-bottom: 10px;
+    color: #111827;
+    font-size: 1.5rem;
+}
+
+.tarjeta-institucion p {
+    margin-bottom: 6px;
+    color: #4B5563;
+}
+
+.btn-editar-institucion,
+.btn-eliminar-institucion {
+    margin-top: 12px;
+    padding: 8px 12px;
+    font-size: .9rem;
+}
+
+.btn-eliminar-institucion {
+    background-color: #DC2626;
+}
+
+.btn-eliminar-institucion:hover {
+    background-color: #B91C1C;
+}
+
+.btn-editar-institucion {
+    background-color: #E5E7EB;
+    color: #374151;
+}
+
+.btn-editar-institucion:hover {
+    background-color: #D1D5DB;
+}
+
+#modal {
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, .5);
+}
+
+#contenido-modal {
+    width: 90%;
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,.15);
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+#formulario-inversion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formulario-inversion input {
+    padding: 10px;
+
+    border: 1px solid #D1D5DB;
+    border-radius: 10px;
+}
+
+#formulario-inversion label {
+    font-weight: bold;
+}
+
+#formulario-inversion button {
+    margin-top: 10px;
+}
+
+#contenido-modal h2 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.subtitulo-modal {
+    text-align: center;
+    color: #6B7280;
+    margin-bottom: 20px;
+}
+
+#agregar-inversion,
+#cerrar-modal {
+    margin: 10px 5px 0;
+}
+
+.tarjeta-inversion {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #D1D5DB;
+    border-radius: 15px;
+    background-color: #F9FAFB;
+}
+
+.tarjeta-inversion p {
+    margin-bottom: 8px;
+}
+
+.tarjeta-inversion button {
+    margin-top: 10px;
+    margin-right: 8px;
+}
+
+.resumen-institucion {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.detalle-inversion {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.detalle-inversion span {
+    color: #6B7280;
+}
+
+.acciones-inversion {
+    margin-top: 15px;
+
+    display: flex;
+    gap: 10px;
+}
+
+#capital-total {
+    text-align: center;
+
+    margin-bottom: 10px;
+
+    color: #059669;
+
+    font-weight: bold;
+
+    font-size: 1.1rem;
+}
